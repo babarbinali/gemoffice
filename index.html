@@ -275,6 +275,17 @@ dialog.dl::backdrop { background: rgba(10, 18, 24, .55); }
 .toast { position: fixed; z-index: 30; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--ink); color: var(--paper);
   padding: 10px 18px; border-radius: 10px; font-size: 15px; opacity: 0; pointer-events: none; transition: opacity .2s; }
 .toast.on { opacity: 1; }
+/* vision 2010 tribute */
+.v2010 { background: linear-gradient(180deg, var(--tint-green), transparent 80%); }
+.v-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
+.v-grid .sec-head { margin-bottom: 0; }
+@media (max-width: 900px) { .v-grid { grid-template-columns: 1fr; gap: 24px; } }
+.v-card { background: var(--card); border: 1px solid var(--rule); border-inline-start: 6px solid var(--green); border-radius: 16px; padding: 24px 26px; display: grid; gap: 10px; }
+.v-card b { font-family: var(--display); font-size: 21px; color: var(--green); }
+html[lang="ar"] .v-card b { font-family: var(--arabic); }
+.v-card p { margin: 0; color: var(--muted); font-size: 16.5px; }
+.v-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.v-tags span { font-size: 13.5px; font-weight: 600; color: var(--green); background: var(--tint-green); border-radius: 999px; padding: 4px 12px; }
 </style>
 </head>
 <body>
@@ -288,6 +299,7 @@ dialog.dl::backdrop { background: rgba(10, 18, 24, .55); }
       GemOffice
     </a>
     <nav>
+      <a href="#vision2010" data-ar="رؤية 2010">Vision 2010</a>
       <a href="#why" data-ar="لماذا مجاني">Why free</a>
       <a href="#apps" data-ar="البرامج">Apps</a>
       <a href="#pdf" data-ar="محرر PDF">PDF Editor</a>
@@ -335,6 +347,21 @@ dialog.dl::backdrop { background: rgba(10, 18, 24, .55); }
       </div>
     </div>
   </div>
+
+  <section id="vision2010" class="v2010">
+    <div class="wrap v-grid">
+      <div class="sec-head">
+        <div class="eyebrow" data-ar="ثمرة حلم رؤية 2010">A fruit of the Vision 2010 dream</div>
+        <h2 data-ar="الخطوة الأولى نحو الاعتماد على الذات">The first step toward self-reliance</h2>
+        <p data-ar="GemOffice برامج مكتبية صُنعت في باكستان، مجانية لكل باكستاني. إنها ثمرة رؤية 2010 التي أطلقها رئيس الوزراء نواز شريف وقادها أحسن إقبال — باكستان تبني تقنيتها بنفسها بدلاً من شراء التراخيص الأجنبية.">GemOffice is office software made in Pakistan, free for every Pakistani. It is a fruit of the Vision 2010 dream, launched by Prime Minister Nawaz Sharif and led by Ahsan Iqbal — a Pakistan that builds its own technology instead of buying foreign licences.</p>
+      </div>
+      <div class="v-card">
+        <b data-ar="شكر وتقدير">With gratitude</b>
+        <p data-ar="نقدّر جهود حكومة باكستان وحكومة البنجاب من أجل باكستان رقمية تعتمد على نفسها، ونأمل أن يخدم GemOffice كل مدرسة ومكتب ومتجر في البلاد.">We appreciate the efforts of the Government of Pakistan and the Government of Punjab toward a digital, self-reliant Pakistan, and we hope GemOffice can serve every school, office and shop in the country.</p>
+        <div class="v-tags"><span data-ar="صُنع في باكستان">Made in Pakistan</span><span data-ar="يدعم الأردية">Urdu support</span><span data-ar="مجاني للجميع">Free for all</span></div>
+      </div>
+    </div>
+  </section>
 
   <section id="why">
     <div class="wrap">
@@ -571,6 +598,7 @@ dialog.dl::backdrop { background: rgba(10, 18, 24, .55); }
             <tr><td>pyspellchecker</td><td>MIT — <a href="https://github.com/barrust/pyspellchecker">github.com</a></td></tr>
             <tr><td>Python</td><td>PSF Licence — <a href="https://docs.python.org/3/license.html">python.org</a></td></tr>
             <tr><td>PyInstaller</td><td>GPL v2 with bootloader exception — <a href="https://pyinstaller.org/en/stable/license.html">pyinstaller.org</a></td></tr>
+            <tr><td>Tesseract OCR</td><td>Apache 2.0 — <a href="https://github.com/tesseract-ocr/tesseract">github.com</a></td></tr>
           </tbody>
         </table>
       </div>
